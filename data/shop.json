@@ -1,0 +1,78 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Легионер Хаоса",
+      "faction": "Хаос",
+      "price": 3500,
+      "image": "https://via.placeholder.com/300x300?text=Chaos+Marine",
+      "description": "Космический десантник Хаоса",
+      "inStock": true
+    },
+    {
+      "id": 2,
+      "name": "Ультрамарин",
+      "faction": "Космодесант",
+      "price": 3200,
+      "image": "https://via.placeholder.com/300x300?text=Ultramarine",
+      "description": "Верный слуга Императора",
+      "inStock": true
+    },
+    {
+      "id": 3,
+      "name": "Орк-Ноб",
+      "faction": "Орки",
+      "price": 2800,
+      "image": "https://via.placeholder.com/300x300?text=Ork+Nob",
+      "description": "Большой и зелёный",
+      "inStock": true
+    },
+    {
+      "id": 4,
+      "name": "Тиранид-Гаргант",
+      "faction": "Тираниды",
+      "price": 4200,
+      "image": "https://via.placeholder.com/300x300?text=Tyranid",
+      "description": "Чужой монстр",
+      "inStock": false
+    },
+    {
+      "id": 5,
+      "name": "Танк Леман Русс",
+      "faction": "Имперская Гвардия",
+      "price": 8900,
+      "image": "https://via.placeholder.com/300x300?text=Leman+Russ",
+      "description": "Основной боевой танк",
+      "inStock": true
+    },
+    {
+      "id": 6,
+      "name": "Некрон-Воин",
+      "faction": "Некроны",
+      "price": 3100,
+      "image": "https://via.placeholder.com/300x300?text=Necron",
+      "description": "Бессмертный воин",
+      "inStock": true
+    },
+    {
+      "id": 7,
+      "name": "Эльдар-Феникс",
+      "faction": "Эльдары",
+      "price": 3600,
+      "image": "https://via.placeholder.com/300x300?text=Eldar",
+      "description": "Изящный и смертоносный",
+      "inStock": true
+    },
+    {
+      "id": 8,
+      "name": "Командующий Кастодес",
+      "faction": "Адептус Кустодес",
+      "price": 5000,
+      "image": "https://via.placeholder.com/300x300?text=Custodes",
+      "description": "Золотой страж Терры",
+      "inStock": true
+    }
+  ],
+  "orders": [],
+  "nextOrderId": 1
+}
